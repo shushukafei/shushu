@@ -4,6 +4,22 @@
 
 ## 使用
 
+### 发给支持安装 Skill 的 AI 助手
+
+把下面这句话连同仓库链接发给对方；对方使用的助手需要能访问 GitHub，并有安装本地 Skill 的能力：
+
+> 请从 https://github.com/shushukafei/shushu 安装 `ophthalmology-followup-poster` Skill。先读取仓库中的 `ophthalmology-followup-poster/SKILL.md` 和 README，检查内容；按你所在平台支持的方式安装整个 Skill 文件夹（包括 `assets`），然后告诉我安装位置和是否成功。不要只复制 SKILL.md。
+
+支持 [skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) 的环境也可直接运行：
+
+```bash
+npx skills add shushukafei/shushu --skill ophthalmology-followup-poster
+```
+
+默认安装到当前项目；若希望所有项目可用，可加 `-g`。纯聊天平台若不能访问文件系统或不支持 Skill 安装，需按该平台的导入方式操作，不能仅凭一条消息完成安装。
+
+### 手动使用
+
 1. 下载或克隆仓库，保留整个 [ophthalmology-followup-poster](ophthalmology-followup-poster) 文件夹。
 2. 在支持 Skill 的助手中加载 [SKILL.md](ophthalmology-followup-poster/SKILL.md)，或按应用支持的方式安装整个文件夹。
 3. 填写 [输入模板](ophthalmology-followup-poster/input-template.md)，附本次原始照片。

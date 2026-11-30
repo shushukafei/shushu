@@ -6,6 +6,12 @@
 
 ## 使用
 
+发给支持 Skill 安装的 AI 助手：
+
+> 请从 https://github.com/shushukafei/shushu 安装 `ophthalmology-followup-poster` Skill。读取并检查 SKILL.md 后安装整个文件夹（包括 assets），完成后报告安装位置。
+
+支持 skills CLI 的助手可用 `npx skills add shushukafei/shushu --skill ophthalmology-followup-poster`。安装器已验证能识别此 Skill 并复制全部资源。是否能直接安装取决于对方平台是否提供文件系统与安装权限。
+
 1. 保持整个文件夹完整，交给支持读取 Skill 的助手；如需自动发现，按所用应用的 Skill 安装方式安装整个文件夹。本包仅交付，未自动安装。
 2. 复制并填写 [input-template.md](input-template.md)，附本次原始患者照片及参考海报。不要只提供旧海报代替原照片。
 3. 请求：“使用 ophthalmology-followup-poster，依据附件与已填写输入模板制作复查案例海报；先保留原图并排版，再完成独立文字校验。”
