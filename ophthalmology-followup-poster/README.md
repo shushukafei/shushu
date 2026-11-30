@@ -27,6 +27,7 @@
 | quality-control-checklist.md | 最终质量检查与核对记录表 |
 | reference-notes.md | 原对话来源、示例与已知局限 |
 | layout-reference.md | 固定版式坐标及可选厚度行规则 |
+| patient-photo-workflow.md | 患者与手持牌的抠图、蒙版及左侧合成步骤 |
 | assets/approved-background.png | 不含人物和文字的已确认风格底图 |
 
 图像模型不能保证中文或身份保真。可靠终稿需要原始照片图层、单独排字及逐字复核；手持牌必须使用原照片，不能重画或覆盖文字。本包不附患者照片或固定病例数据，不提供医疗判断，也不自动发布海报。
