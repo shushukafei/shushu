@@ -1,0 +1,4 @@
+interface:
+  display_name: "See100 photo"
+  short_description: "制作视百年眼科术后复查海报，保留真实患者照片并逐字核对病例"
+  default_prompt: "使用 $see100-photo，根据本次患者照片和已确认数据制作复查海报，并独立核对人物、手持牌与所有文字。"
