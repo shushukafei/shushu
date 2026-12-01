@@ -12,7 +12,7 @@
 
 支持 skills CLI 的环境可用 `npx skills add shushukafei/shushu --skill see100-photo`。能否直接安装取决于对方平台的文件访问与安装能力。
 
-每次制作先填写 [输入模板](input-template.md)，附原始患者照片和本次确认的病例文案，再请求使用 `$see100-photo` 制作海报。以 [无患者模板](assets/see100-blank-layout.png) 为版式起点，按 [照片流程](patient-photo-workflow.md) 抠图合成，在编辑器中准确排字，并按 [质量清单](quality-control-checklist.md) 独立复核。图像模型不能保证中文、数字、人物或手持牌文字准确。
+附原始患者照片和本次确认的病例文案，再请求使用 `$see100-photo` 制作海报。默认直接用 [固定模板](assets/see100-blank-layout.png) 抠图排字，在最终 PNG 上对照原始输入做一轮核对后交付。有问题时只放大对应区域。有资料缺失时可用 [输入模板](input-template.md)，需要详细验收时使用 [质量清单](quality-control-checklist.md)。
 
 ## 文件
 
